@@ -1,0 +1,46 @@
+extends: default
+
+configuration:
+  pageTitle: 清霖
+  pageTitleSuffix: " · 笔记"
+  locale: zh-CN
+  baseUrl: sunjionglin.github.io/Obsidian
+  analytics: null
+  ignorePatterns:
+    - private
+    - templates
+    - .obsidian
+    - .git
+    - .github
+    - .dsh
+  theme:
+    fontOrigin: local
+    typography:
+      header: PingFang SC
+      body: PingFang SC
+      code: SF Mono
+    colors:
+      lightMode:
+        light: "#fdfaf6"
+        lightgray: "#e9e4dc"
+        gray: "#b3aaa0"
+        darkgray: "#4a453f"
+        dark: "#2a2622"
+        secondary: "#8a6a4a"
+        tertiary: "#a8836a"
+        highlight: rgba(168, 131, 106, 0.15)
+        textHighlight: "#ffe08a88"
+      darkMode:
+        light: "#1b1a18"
+        lightgray: "#2b2926"
+        gray: "#6b655d"
+        darkgray: "#d6cfc6"
+        dark: "#f2ece4"
+        secondary: "#c9a27f"
+        tertiary: "#a8836a"
+        highlight: rgba(168, 131, 106, 0.15)
+        textHighlight: "#c9a27f88"
+
+plugins:
+  - source: "@quartz-community/og-image"
+    enabled: false
