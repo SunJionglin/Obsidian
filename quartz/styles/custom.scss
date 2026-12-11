@@ -33,7 +33,7 @@ h6 {
 }
 
 // 正文做成一张白卡片，跟博客的文章卡片一个感觉
-#quartz-body .center .page {
+#quartz-root article {
   background: #ffffff;
   border-radius: 8px;
   padding: 1.75rem 2.25rem;
@@ -41,7 +41,7 @@ h6 {
 }
 
 // 两侧留白，不铺白
-#quartz-body .sidebar {
+#quartz-root .sidebar {
   background: transparent;
 }
 
@@ -62,7 +62,7 @@ html[saved-theme="dark"] body {
   background: #161616;
 }
 
-html[saved-theme="dark"] #quartz-body .center .page {
+html[saved-theme="dark"] #quartz-root article {
   background: #1f1f1f;
   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4);
 }
@@ -81,7 +81,7 @@ html[saved-theme="dark"] h6 {
 }
 
 @media (max-width: 800px) {
-  #quartz-body .center .page {
+  #quartz-root article {
     border-radius: 0;
     padding: 1rem 1.1rem;
     box-shadow: none;
