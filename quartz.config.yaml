@@ -4,7 +4,7 @@ configuration:
   pageTitle: 清霖
   pageTitleSuffix: " · 笔记"
   locale: zh-CN
-  baseUrl: sunjionglin.github.io/Obsidian
+  baseUrl: sunjionglin.github.io/Mine/notes
   analytics: null
   ignorePatterns:
     - private
@@ -21,25 +21,25 @@ configuration:
       code: SF Mono
     colors:
       lightMode:
-        light: "#fdfaf6"
-        lightgray: "#e9e4dc"
-        gray: "#b3aaa0"
-        darkgray: "#4a453f"
-        dark: "#2a2622"
-        secondary: "#8a6a4a"
-        tertiary: "#a8836a"
-        highlight: rgba(168, 131, 106, 0.15)
-        textHighlight: "#ffe08a88"
+        light: "#eeeeee"
+        lightgray: "#e4e4e4"
+        gray: "#bbbbbb"
+        darkgray: "#444444"
+        dark: "#222222"
+        secondary: "#ff5252"
+        tertiary: "#ff7c7c"
+        highlight: rgba(255, 82, 82, 0.12)
+        textHighlight: "#ffd0d088"
       darkMode:
-        light: "#1b1a18"
-        lightgray: "#2b2926"
-        gray: "#6b655d"
-        darkgray: "#d6cfc6"
-        dark: "#f2ece4"
-        secondary: "#c9a27f"
-        tertiary: "#a8836a"
-        highlight: rgba(168, 131, 106, 0.15)
-        textHighlight: "#c9a27f88"
+        light: "#1b1b1b"
+        lightgray: "#2b2b2b"
+        gray: "#777777"
+        darkgray: "#d9d9d9"
+        dark: "#f0f0f0"
+        secondary: "#ff7c7c"
+        tertiary: "#ffafaf"
+        highlight: rgba(255, 82, 82, 0.12)
+        textHighlight: "#ff525288"
 
 plugins:
   - source: "@quartz-community/og-image"
