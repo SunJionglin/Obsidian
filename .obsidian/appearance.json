@@ -4,5 +4,6 @@
   "textFontFamily": "",
   "cssTheme": "Blue Topaz",
   "translucency": false,
-  "theme": "moonstone"
+  "theme": "moonstone",
+  "showRibbon": true
 }
